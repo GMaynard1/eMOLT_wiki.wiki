@@ -7,3 +7,11 @@
 - [ ] Heat gun
 - [ ] Lighter
 - [ ] Philips screwdrivers (sizes P0 - P4)
+- [ ] Flat head screwdrivers (sizes 1/8 and 3/16)
+- [ ] Side cutters (large and small)
+- [ ] Utility knife
+- [ ] Replacement blades for the utility knife
+- [ ] Bicycle pump
+- [ ] Pressure chamber (Click [here]() for instruction on how to build one)
+- [ ] USB **WIRED** keyboard (**NOT** wireless)
+- [ ] 7/16" wrench x2 or a 7/16" wrench and a 7/16" ratchet/socket (extras are always good)
