@@ -5,6 +5,6 @@ Welcome to the eMOLT_wiki wiki!
 ### Hardware 
 
 #### Overview
-#### [Installation Materials Checklist]()
+#### [Installation Materials Checklist](https://github.com/GMaynard1/eMOLT_wiki/wiki/Installation-Materials-Checklist)
 #### Installation Guide (AC power)
 #### Installation Guide (DC power)
