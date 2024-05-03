@@ -1,1 +1,0 @@
-These subpages will include information about hardware used in the eMOLT program
