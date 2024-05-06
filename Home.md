@@ -1,4 +1,4 @@
-Welcome to the eMOLT_wiki wiki!
+Welcome to the eMOLT hardware wiki!
 
 ## Table of Contents
 
