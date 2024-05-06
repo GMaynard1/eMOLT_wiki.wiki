@@ -3,44 +3,46 @@
 ## Tools
 *Reusable, bring these to the boat and bring them home again*
 
-- [ ] Power drill (preferably battery powered)
-- [ ] Charged batteries
-- [ ] 1/2" Drill Bit
-- [ ] Heat gun
-- [ ] Lighter
-- [ ] Philips screwdrivers (sizes P0 - P4)
-- [ ] Flat head screwdrivers (sizes 1/8 and 3/16)
-- [ ] Side cutters (large and small)
-- [ ] Utility knife
-- [ ] Replacement blades for the utility knife
+- [ ] 1/2" Drill Bit (bring several, at least one new)
+- [ ] 120V AC extension cord reel
+- [ ] 7/16" wrench x2 or a 7/16" wrench and a 7/16" ratchet/socket (extras are always good)
+- [ ] Adjustable wrenches (small and medium)
 - [ ] Bicycle pump
+- [ ] Charged batteries for any power tools
+- [ ] Flat head screwdrivers (sizes 1/8 and 3/16)
+- [ ] Heat gun
+- [ ] Hex drivers (5 mm and 4.5 mm)
+- [ ] Lighter
+- [ ] Mobile phone with hotspot capability or Mobile hotspot
+- [ ] Multimeter
+- [ ] Needle nose pliers
+- [ ] Nut driver (5/16")
+- [ ] Philips screwdrivers (sizes P0 - P4)
+- [ ] Pliers
+- [ ] Power drill (preferably battery powered)
 - [ ] Pressure chamber (Click [here]() for instruction on how to build one)
+- [ ] Replacement blades for the utility knife
+- [ ] Scissors
+- [ ] Side cutters (large and small)
+- [ ] Tweezers
+- [ ] Utility knife
+- [ ] Wire cutters
+- [ ] Wire strippers / crimpers
+
+## Electronics
+- [ ] Laptop
 - [ ] USB **WIRED** keyboard (**NOT** wireless)
 - [ ] USB **WIRED** mouse (**NOT** wireless)
-- [ ] 7/16" wrench x2 or a 7/16" wrench and a 7/16" ratchet/socket (extras are always good)
-- [ ] Multimeter
-- [ ] Pliers
-- [ ] Needle nose pliers
-- [ ] Wire cutters
-- [ ] Scissors
-- [ ] Adjustable wrenches (small and medium)
-- [ ] Hex drivers (5 mm and 4.5 mm)
-- [ ] Wire strippers / crimpers
-- [ ] 120V AC extension cord reel
-- [ ] Tweezers
-- [ ] Nut driver (5/16")
-- [ ] Laptop
-- [ ] Mobile phone with hotspot capability or Mobile hotspot
 
 ## Equipment
 *What you're actually installing*
 
-- [ ] Deckbox
 - [ ] AC Power Supply with USB-C Cable
+- [ ] Deckbox
 - [ ] DC Voltage Converter
 - [ ] Extra-long (~10') USB-C Cable
-- [ ] Logger(s)
 - [ ] Housing(s)
+- [ ] Logger(s)
 
 ## Consumables
 *Stuff you'll use up eventually. Keep a bunch of this on hand*
