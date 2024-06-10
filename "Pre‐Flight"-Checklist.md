@@ -1,0 +1,1 @@
+- [ ] Plug in deckbox to make sure it powers up. 
