@@ -1,6 +1,5 @@
 # Before going to the boat
-- [ ] Plug in deckbox to make sure it powers up.
-
-> *Note -- if the deckbox powers on but only boots to the Linux desktop instead of automatically starting the DDH software, you can activate the DDH software by [following these steps](). You can also call George or Huanxin to activate the software.*
-
- 
+- [ ] Plug in deckbox to make sure it powers up. 
+- [ ] Check the DDH home page for any error messages. It may take several minutes to get a GPS fix when first powering up. 
+- [ ] Check to make sure that the DDH software is up to date. The version number running on your deckbox can be found on the *Details* tab. The latest DDH version number can be found [here](https://github.com/LowellInstruments/ddh) -- see screenshot below. 
+> ![screenshot showing where to check DDH software version on GitHub](https://github.com/GMaynard1/eMOLT_wiki/blob/main/Pictures/ddh_version_github.png) 
