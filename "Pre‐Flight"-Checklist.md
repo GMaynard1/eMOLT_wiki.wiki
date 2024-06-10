@@ -6,6 +6,8 @@
 
 - [ ] Check to make sure the logger offloads correctly. This procedure will vary slightly depending on which type of logger you are installing.
 
-> - Moana TD Logger
-> - Lowell DO Logger
-> - Lowell TD Logger
+> - [Moana TD Logger]()
+> - [Lowell DO Logger]()
+> - [Lowell TD Logger]()
+
+- [ ] Pack your [installation toolkit](https://github.com/GMaynard1/eMOLT_wiki/wiki/Installation-Materials-Checklist) and make sure all consumables are refilled from the previous install 
