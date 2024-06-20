@@ -65,6 +65,7 @@
 - [ ] 32 GB SSD preinstalled with DDH Software
 - [ ] 32 GB SD card preinstalled with DDH Software
 - [ ] SSD to USB adapter
+- [ ] DC Voltage Converter
 - [ ] Raspberry Pi 4 Model B
 - [ ] Juice4Halt board
 - [ ] USB A to micro b cable (4")
@@ -73,3 +74,4 @@
 - [ ] External GPS Antenna Assembly
 - [ ] Replacement legs for deckbox
 - [ ] Replacement mounting plate for deckbox
+- [ ] Spare logger
