@@ -63,6 +63,7 @@
 ## Spare Parts
 **For servicing deckboxes and loggers in the field**
 - [ ] 32 GB SSD preinstalled with DDH Software
+- [ ] 32 GB SD card preinstalled with DDH Software
 - [ ] SSD to USB adapter
 - [ ] Raspberry Pi 4 Model B
 - [ ] Juice4Halt board
