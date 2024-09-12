@@ -3,7 +3,7 @@
 ## Tools
 *Reusable, bring these to the boat and bring them home again*
 
-- [ ] 1/2" Drill Bit (bring several, at least one new)
+- [ ] 1/4" Drill Bit (bring several, at least one new)
 - [ ] 120V AC extension cord reel
 - [ ] 7/16" wrench x2 or a 7/16" wrench and a 7/16" ratchet/socket (extras are always good)
 - [ ] Adjustable wrenches (small and medium)
